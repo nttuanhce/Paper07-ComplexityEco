@@ -1,0 +1,12 @@
+# Versions used for the results in the paper (Google Colab, Python 3.13, CPU runtime)
+tensorflow==2.21.0
+keras==3.13.2
+yfinance==1.7.0
+curl_cffi
+numpy
+pandas
+scikit-learn
+scipy
+statsmodels
+matplotlib
+joblib
